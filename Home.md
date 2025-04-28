@@ -11,25 +11,8 @@ Wireframes :
 * Games_mobile : https://wireframe.cc/nPu21R
 * Games_largeScreen : https://wireframe.cc/RyufPI
 
-Conseils :
-
 
 <h2>📚 Objectif Général</h2>
-<p>Tu dois construire <strong>des éléments dynamiques</strong> sur une page Web :</p>
-<ul>
-<li>
-<p>en manipulant le <strong>DOM</strong> (Document Object Model),</p>
-</li>
-<li>
-<p>en utilisant <strong>JavaScript</strong> pour créer, insérer, modifier, ou supprimer des éléments,</p>
-</li>
-<li>
-<p>en récupérant des données via <strong>Ajax (fetch)</strong>,</p>
-</li>
-<li>
-<p>en réagissant aux <strong>événements utilisateurs</strong> (clics, soumissions de formulaires, etc.).</p>
-</li>
-</ul>
 <h2><strong>Itération 1 : Réalisation du Feed / Mur de Posts</strong> (1 jour)</h2>
 <p><strong>Concepts à comprendre :</strong></p>
 <ul>

@@ -2,6 +2,7 @@ Welcome to the MHW_Site_Practise wiki!
 
 
 API : https://docs.mhw-db.com/#introduction
+* https://mhw-db.com/monsters
 
 Wireframes :
 * Index_mobile : https://wireframe.cc/PtHhMi 
